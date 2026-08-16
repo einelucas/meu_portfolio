@@ -47,7 +47,7 @@ A navegação troca o conteúdo sem recarregar a página, e a interface se adapt
 ## Estrutura
 
 ```text
-meu_portfolio/
+portfolio/
 ├── index.html
 └── assets/
     ├── css/
@@ -60,8 +60,8 @@ meu_portfolio/
 ## Como executar
 
 ```bash
-git clone https://github.com/einelucas/meu_portfolio.git
-cd meu_portfolio
+git clone https://github.com/einelucas/portfolio.git
+cd portfolio
 ```
 
 Como o projeto é estático, abra `index.html` diretamente no navegador ou utilize um servidor local:
