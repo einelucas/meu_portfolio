@@ -2,7 +2,7 @@
 
 # Portfólio — Lucas Pinheiro
 
-**Portfólio pessoal responsivo para apresentar trajetória, competências, projetos e formas de contato.**
+**Portfólio pessoal responsivo de Lucas F N Pinheiro, Desenvolvedor Full Stack e UI/UX, para apresentar trajetória, tecnologias, projetos e formas de contato.**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,vercel&theme=dark" alt="HTML, CSS, JavaScript e Vercel" />
 
@@ -19,17 +19,29 @@ A navegação troca o conteúdo sem recarregar a página, e a interface se adapt
 ## Seções
 
 - **Sobre:** apresentação, serviços e depoimentos
-- **Experiência:** formação, projetos e trajetória
-- **Portfólio:** galeria de projetos com filtros por categoria
+- **Experiência:** formação, trajetória e grade de tecnologias
+- **Portfólio:** galeria de projetos com filtros por categoria (múltiplas categorias por projeto)
 - **Estudos:** publicações e conteúdos de aprendizado
 - **Contato:** formulário e informações profissionais
+
+## Projetos em destaque
+
+| Projeto | Categorias | Tecnologias | Link |
+| --- | --- | --- | --- |
+| **SmartPlate AI** | IA e Dados · Produtos SaaS | Next.js, TypeScript, React, Tailwind CSS, PostgreSQL, Prisma | [Demo](https://smartplateaibeta.vercel.app/) |
+| **Central de Indicadores** | Sistemas Corporativos | Nuxt, Vue, TypeScript, Python, FastAPI, PostgreSQL | [GitHub](https://github.com/einelucas/centraldeindicadores-inp) |
+| **Central de Solicitações** | Sistemas Corporativos | Nuxt, Vue, TypeScript, Python, FastAPI, PostgreSQL, Docker | [GitHub](https://github.com/einelucas/sistema-de-chamados) |
+| **ChainLinks** | Produtos SaaS | Next.js, TypeScript, React, PostgreSQL, Prisma, Supabase | [GitHub](https://github.com/einelucas/chainlinks) |
+| **Mini ERP** | Sistemas Corporativos | Node.js, Express, PostgreSQL, Prisma | [Demo](https://mini-erp-henna.vercel.app/) |
+
+> O projeto **Industrial Maintenance Intelligence** (Next.js, TypeScript, Python, FastAPI, PostgreSQL, Prisma, scikit-learn) tem repositório privado e foi mantido fora da galeria até que exista uma imagem sanitizada e autorizada para divulgação.
 
 ## Funcionalidades
 
 - Layout responsivo
 - Sidebar expansível em dispositivos móveis
 - Navegação entre seções com JavaScript
-- Filtro de projetos por categoria
+- Filtro de projetos por categoria, com suporte a projetos pertencentes a mais de uma categoria (`data-categories`) e valores de filtro dedicados (`data-filter-value`)
 - Modal para visualizar depoimentos
 - Galeria com imagens e links externos
 - Validação básica do formulário de contato
@@ -40,7 +52,8 @@ A navegação troca o conteúdo sem recarregar a página, e a interface se adapt
 - HTML5 semântico
 - CSS3 com variáveis, media queries, animações e layout responsivo
 - JavaScript puro para interações e filtros
-- Ionicons para ícones
+- Ionicons para os ícones gerais da interface
+- [Iconify](https://iconify.design/) (API de SVG, sem build) para os logos das tecnologias na aba Experiência
 - Google Fonts
 - Deploy estático no Vercel
 
@@ -52,7 +65,8 @@ portfolio/
 └── assets/
     ├── css/
     │   └── style.css
-    ├── images/              # Perfil, projetos e artigos
+    ├── images/                          # Perfil, projetos e artigos
+    │   └── project-preview-pending.svg  # Placeholder para projetos sem captura real ainda
     └── js/
         └── script.js        # Navegação, filtros e modais
 ```

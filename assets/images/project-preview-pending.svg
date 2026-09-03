@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="pendingTitle">
+  <title id="pendingTitle">Captura de tela ainda não disponível</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b2b2c" />
+      <stop offset="100%" stop-color="#131313" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" />
+  <rect x="1" y="1" width="798" height="448" fill="none" stroke="#3a3a3b" stroke-width="2" />
+  <g transform="translate(400,195)" fill="none" stroke="#ffdb70" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <path d="M-38 -30 L-68 0 L-38 30" />
+    <path d="M38 -30 L68 0 L38 30" />
+    <path d="M8 -38 L-8 38" />
+  </g>
+  <text x="400" y="270" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="500" fill="#f5f5f5">
+    Prévia em breve
+  </text>
+  <text x="400" y="298" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="14" fill="#d6d6d6">
+    Captura de tela ainda não disponível
+  </text>
+</svg>
